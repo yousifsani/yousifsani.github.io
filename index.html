@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yousif Sani — Mechatronics Engineer</title>
 <meta name="description" content="Mechatronics engineer building autonomous systems, robots and embedded solutions.">
+<meta property="og:title" content="Yousif Sani — Mechatronics Engineer">
+<meta property="og:description" content="Robots, embedded systems, CAD and computer vision.">
+<meta property="og:image" content="https://yousifsani.github.io/images/walker.jpg">
+<meta property="og:url" content="https://yousifsani.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -90,6 +94,8 @@ nav{position:fixed;top:14px;left:0;right:0;z-index:50}
 .card.hide{display:none}
 .vis{height:230px;position:relative;display:grid;place-items:center;color:#fff;font:700 40px 'Space Grotesk';letter-spacing:-.02em}
 .vis span.b{position:absolute;top:14px;left:14px;background:#e8e8e8;color:#111;font:600 12px 'Space Grotesk';padding:6px 12px;border-radius:999px;letter-spacing:.03em}
+.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.vis span.b{z-index:1}
+.card.wide{grid-column:1/-1}.wide .vis{grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line)}.wide .vis img{position:static;min-width:0;min-height:0}
 .card .in{padding:24px}
 .card h3{font-size:20px;margin-bottom:12px}
 .tags{display:flex;gap:8px;flex-wrap:wrap}
@@ -111,6 +117,7 @@ small.ph2{display:block;margin-top:20px;color:var(--mut);font-size:14px}
 footer{padding:28px 0 40px;text-align:center;color:#888;font-size:14px}
 
 @media(max-width:820px){
+ .wide .vis{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;height:300px}
  .menu{display:block}.nav{position:relative}.links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px 24px;flex-direction:column;gap:14px}.nav.open .links{display:flex}.nav>.btn{display:none}.about,.grid{grid-template-columns:1fr}
  .svc p{display:none}.svc a{gap:14px}.svc .arr{margin-left:auto}
  .soc{flex-direction:row}.item{flex-direction:column;gap:4px}
@@ -191,10 +198,11 @@ footer{padding:28px 0 40px;text-align:center;color:#888;font-size:14px}
   <button class="chip" data-f="cad">CAD &amp; Simulation</button>
  </div>
  <div class="grid">
+  <article class="card wide" data-c="cad"><div class="vis"><span class="b">CAD</span><img src="images/walker.jpg" alt="Four-legged robot" loading="lazy"><img src="images/quadcopter.jpg" alt="Quadcopter" loading="lazy"><img src="images/delta.jpg" alt="Delta robot" loading="lazy"><img src="images/tracked-robot.jpg" alt="Tracked robot" loading="lazy"></div><div class="in"><h3>19 Robotics Machines in SolidWorks</h3><div class="tags"><i>SolidWorks 2026</i><i>YUSYN CAD</i><i>407 part files</i><a href="https://github.com/yousifsani/yusyn-cad-files" target="_blank" rel="noopener" style="font-size:13px;text-decoration:underline">yusyn-cad-files repo ↗</a></div></div></article>
   <article class="card" data-c="robotics"><div class="vis" style="background:linear-gradient(135deg,#0b0b12,#1f2a44)"><span class="b">ROBOTICS</span>MAZE BOT</div><div class="in"><h3>Autonomous Maze-Solving Robot</h3><div class="tags"><i>ESP32</i><i>HC-SR04</i><i>L298N</i><i>Wall-following</i></div></div></article>
   <article class="card" data-c="robotics"><div class="vis" style="background:linear-gradient(135deg,#1a1a1a,#3b2a1f)"><span class="b">ROBOTICS</span>12-SERVO SPIDER</div><div class="in"><h3>Quadruped Spider Robot</h3><div class="tags"><i>Arduino</i><i>Bluetooth</i><i>Crawl gait</i></div></div></article>
   <article class="card" data-c="ai"><div class="vis" style="background:linear-gradient(135deg,#2a0f0f,#7a2b14)"><span class="b">AI &amp; VISION</span>FIRE DETECT</div><div class="in"><h3>Fire Detection with YOLOv11</h3><div class="tags"><i>YOLOv11</i><i>Python</i><i>Computer Vision</i></div></div></article>
-  <article class="card" data-c="cad"><div class="vis" style="background:linear-gradient(135deg,#0f1f2a,#14507a)"><span class="b">CAD</span>ROBOTIC ARM</div><div class="in"><h3>Robotic Arm with Gripper</h3><div class="tags"><i>SolidWorks 2022</i><i>Motion Study</i><a href="https://github.com/yousifsani/cad-models" target="_blank" rel="noopener" style="font-size:13px;text-decoration:underline">cad-models repo ↗</a></div></div></article>
+  <article class="card" data-c="cad"><div class="vis"><span class="b">CAD</span><img src="images/robot-arm.jpg" alt="Robotic arm with gripper in SolidWorks" loading="lazy"></div><div class="in"><h3>Robotic Arm with Gripper</h3><div class="tags"><i>SolidWorks 2022</i><i>Motion Study</i><a href="https://github.com/yousifsani/cad-models" target="_blank" rel="noopener" style="font-size:13px;text-decoration:underline">cad-models repo ↗</a></div></div></article>
   <article class="card" data-c="robotics"><div class="vis" style="background:linear-gradient(135deg,#1c1a0b,#6b5a14)"><span class="b">ROBOTICS</span>SOLAR TRACKER</div><div class="in"><h3>Dual-Axis Solar Tracking System</h3><div class="tags"><i>Servos</i><i>LDR sensing</i><i>Embedded</i></div></div></article>
   <article class="card" data-c="robotics"><div class="vis" style="background:linear-gradient(135deg,#101820,#2b4a3a)"><span class="b">EMBEDDED</span>INCLINOMETER</div><div class="in"><h3>MPU6050 Inclinometer &amp; Parking Gate</h3><div class="tags"><i>MPU6050</i><i>Servo</i><i>Arduino</i></div></div></article>
  </div>
